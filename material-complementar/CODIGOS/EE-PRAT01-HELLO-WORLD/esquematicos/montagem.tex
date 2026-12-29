@@ -1,0 +1,24 @@
+% Fonte do esquemático da EE-PRAT01. O mesmo desenho entra na Figura 3.4.
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage[european,siunitx]{circuitikz}
+\usepackage{amsmath}
+\begin{document}
+\begin{circuitikz}[scale=0.85, transform shape]
+\node[font=\sffamily\bfseries\small, anchor=west] at (0,1.55) {LED externo};
+
+\draw (0,0) node[left=3pt]{GPIO10}
+    to[short, o-] ++(0.55,0)
+    to[R, l=\qty{330}{\ohm}] ++(2.35,0)
+    to[led, l_={LED externo}] ++(2.15,0)
+    -- ++(0.85,0)
+    to[short] ++(0,-0.55) node[ground]{};
+
+\node[font=\small\sffamily, anchor=west, align=left] at (0,-1.55)
+    {Alimentação: USB. Referência: GND comum.\\
+     GPIO8: LED integrado, ativo em nível baixo, sem ligação externa.\\
+     GPIO8 é pino de \textit{strap}: não acrescente circuito nesse pino.};
+\end{circuitikz}
+\end{document}

@@ -1,0 +1,46 @@
+% Fonte do esquemático da EE-PRAT02. O mesmo desenho entra na Figura 4.8.
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage[european,siunitx]{circuitikz}
+\usepackage{amsmath}
+\begin{document}
+\begin{circuitikz}[scale=0.72, transform shape]
+\node[font=\sffamily\bfseries\small, anchor=west] at (0,2.55) {Saída digital};
+
+\draw (0,1.15) node[left=3pt]{GPIO7}
+    to[short, o-] ++(0.5,0)
+    to[R, l=\qty{330}{\ohm}] ++(2.25,0)
+    to[led, l_={LED RESULTADO}] ++(2.15,0)
+    -- ++(0.9,0)
+    to[short] ++(0,-0.5) node[ground]{};
+
+\begin{scope}[xshift=8.0cm]
+\node[font=\sffamily\bfseries\small, anchor=west] at (0,2.55) {Entrada digital};
+
+\draw (0,1.15) node[left=3pt]{\qty{3,3}{V}}
+    to[short, o-] ++(0.4,0)
+    to[R, l=\qty{10}{\kilo\ohm}] ++(2.15,0)
+    coordinate (n6)
+    to[short, *-] ++(1.5,0)
+    coordinate (b6)
+    to[short, *-] ++(1.55,0)
+    to[short, -o] ++(0.18,0)
+    node[right=3pt]{GPIO6};
+
+\draw (n6)
+    to[C, l_=\qty{100}{\nano\farad}]
+    ++(0,-1.75) node[ground]{};
+
+\draw (b6)
+    to[push button, l={Botão REAÇÃO}]
+    ++(0,-1.75) node[ground]{};
+\end{scope}
+
+\node[font=\small\sffamily, anchor=west, align=left] at (0,-2.55)
+    {Alimentação: USB e \qty{3,3}{V} da placa. Referência: GND comum.\\
+     Botão ativo em nível baixo. LED ativo em nível alto.\\
+     GPIO2, GPIO8 e GPIO9 permanecem livres.};
+\end{circuitikz}
+\end{document}

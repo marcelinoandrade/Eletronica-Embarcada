@@ -1,0 +1,24 @@
+# Apêndice B.5 — artefatos de compilação, configuração local e segredos
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+*.elf
+*.bin
+*.map
+*.o
+*.d
+EE-EXP*-log.txt
+log.*.txt
+*.aux
+*.log
+esquematicos/*.aux
+esquematicos/*.log
+.env
+*.pem
+*.key
+*.secret
+
+# Preservar arquivos indispensáveis à reprodução dos projetos
+!sdkconfig.defaults
