@@ -5,7 +5,7 @@
 **Instituição:** Universidade de Brasília — Faculdade de Ciências e Tecnologias em Engenharia (FCTE)  
 **Disciplina:** Eletrônica Embarcada (FGA0308)
 
-Este repositório reúne o material de apoio destinado aos estudantes da disciplina: laboratórios virtuais RISC-V, manuais complementares, práticas introdutórias completas e esqueletos compiláveis dos quatro projetos experimentais e do projeto integrador. As implementações docentes completas dos projetos e as avaliações não fazem parte deste repositório.
+Este repositório reúne o material de apoio destinado aos estudantes da disciplina: o plano de ensino, laboratórios virtuais RISC-V, manuais complementares, práticas introdutórias completas e esqueletos compiláveis dos quatro projetos experimentais e do projeto integrador. As implementações docentes completas dos projetos e as avaliações não fazem parte deste repositório.
 
 ## Plataforma experimental de referência
 
@@ -31,6 +31,7 @@ As práticas introdutórias (`EE-PRAT01` e `EE-PRAT02`, validadas em hardware em
 
 ## Estrutura deste repositório
 
+- `Plano_de_Ensino.pdf` — plano de ensino da disciplina FGA0308 no semestre 01/2027 (3 páginas, compilação de 29 de dezembro de 2026).
 - `livro/` — primeira edição didática em PDF: `Livro_Eletrônica_Embarcada.pdf` (V1.0 — 2027, 206 páginas, compilação de 29 de dezembro de 2026).
 - `slides/` — reservada para as apresentações de aula; a pasta contém apenas `.gitkeep`.
 - `simuladores/` — quatro laboratórios virtuais autônomos em HTML/JavaScript (`LV-RV01.html` a `LV-RV04.html`); abrem localmente no navegador, sem internet, e não substituem o livro nem o hardware.
@@ -61,7 +62,7 @@ Não versionar `build/`, `sdkconfig`, `sdkconfig.old`, `managed_components/`, `d
 
 Este repositório adota licenças distintas conforme a natureza de cada material (ver [`LICENSE.md`](LICENSE.md) para detalhes):
 
-- **Livro em PDF, manuais didáticos autorais, slides autorais e simuladores RISC-V (LV-RV01 a LV-RV04):** [CC BY-NC-ND 4.0 Internacional](licencas/CC-BY-NC-ND-4.0.md)
+- **Livro em PDF, plano de ensino, manuais didáticos autorais, slides autorais e simuladores RISC-V (LV-RV01 a LV-RV04):** [CC BY-NC-ND 4.0 Internacional](licencas/CC-BY-NC-ND-4.0.md)
 - **Exemplos em C e Assembly e esqueletos dos projetos:** [MIT License](licencas/MIT.txt)
 - **Fontes LaTeX, implementações docentes e avaliações:** acesso reservado (fora deste repositório)
 
